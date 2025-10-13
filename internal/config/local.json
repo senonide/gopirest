@@ -1,0 +1,18 @@
+{
+    "server": {
+        "port": 8080,
+        "host": "0.0.0.0",
+        "mode": "debug"
+    },
+    "database": {
+        "name": "gopirest",
+        "user": "gopirest_user",
+        "password": "gopirest_password",
+        "host": "localhost:27017",
+        "timeout": 10
+    },
+    "logging": {
+        "level": "debug",
+        "format": "text"
+    }
+}

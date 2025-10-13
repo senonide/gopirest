@@ -1,0 +1,7 @@
+{
+    "port": 8080,
+    "dbName": "gopirest",
+    "dbUser": "gopirest_user",
+    "dbPw": "gopirest_password",
+    "dbHost": "localhost:27017"
+}
