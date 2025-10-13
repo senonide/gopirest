@@ -1,0 +1,18 @@
+{
+    "server": {
+        "port": 8080,
+        "host": "0.0.0.0",
+        "mode": "release"
+    },
+    "database": {
+        "name": "gopirest",
+        "user": "gopirest_user",
+        "password": "gopirest_password",
+        "host": "10.89.1.4:27017",
+        "timeout": 10
+    },
+    "logging": {
+        "level": "info",
+        "format": "json"
+    }
+}
